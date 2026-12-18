@@ -7,12 +7,13 @@ import random
 # Imports et constantes
 # Importer msvcrt pour détecter les touches sous Windows
 # La touche qui sauvegarde la partie
-
+AAAAA
 
 from rich.console import Console
 from rich.panel import Panel
 from rich.columns import Columns
 from rich.align import Align
+
 
 
 TEAM_SIZE = 3
